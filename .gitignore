@@ -1,0 +1,86 @@
+############################
+# GLOBAL
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+############################
+# PYTHON / FASTAPI
+############################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Virtualenv
+venv/
+.env
+.env.*
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+.cache/
+
+############################
+# PLAYWRIGHT
+############################
+playwright/.cache/
+.ms-playwright/
+
+############################
+# FLUTTER / DART
+############################
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+############################
+# ANDROID
+############################
+android/.gradle/
+android/app/build/
+android/key.properties
+android/*.keystore
+
+############################
+# IOS
+############################
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+
+############################
+# NODE (au cas où)
+############################
+node_modules/
+
+############################
+# DOCKER
+############################
+*.tar
+*.tar.gz
+
+############################
+# NAS / SYNOLOGY
+############################
+@eaDir/
+.SynologyWorkingDirectory/
+
+############################
+# IDE
+############################
+.vscode/
+.idea/
+*.iml
